@@ -1,15 +1,29 @@
+# ============================================================
+# DeepHartree — Python Dependencies
+# ============================================================
+
+# ── Core ML Framework ──
 torch>=2.0
-torch_geometric
-torch_scatter
+torch-geometric
+torch-scatter
+
+# ── Scientific Computing ──
 numpy
 scipy
 scikit-learn
-tqdm
-matplotlib
+
+# ── Quantum Chemistry ──
 pyscf
 gpu4pyscf
 cupy-cuda12x
 ase
-torchani
 rdkit
+xtb-python
+
+# ── Molecular Dynamics & Potentials ──
+torchani
+
+# ── Visualization & Utilities ──
+matplotlib
+tqdm
 umap-learn

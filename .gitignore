@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training artifacts
+training_results/
+finetune_base_results/
+checkpoint_*.pth
+*.log
+
+# Large data files
+*.cub
+*.traj
+*.npy
+!qm_vibration_*.npz
+
+# Plots (generated)
+*.png
+!framework.png
+!time_test.png
+!conf.png
+!IR.png

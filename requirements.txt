@@ -1,0 +1,15 @@
+torch>=2.0
+torch_geometric
+torch_scatter
+numpy
+scipy
+scikit-learn
+tqdm
+matplotlib
+pyscf
+gpu4pyscf
+cupy-cuda12x
+ase
+torchani
+rdkit
+umap-learn

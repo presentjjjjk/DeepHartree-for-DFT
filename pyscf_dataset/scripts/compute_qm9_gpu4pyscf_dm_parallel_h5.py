@@ -561,7 +561,7 @@ def main() -> None:
     if not archive.exists():
         raise FileNotFoundError(
             f"QM9 archive not found: {archive}\n"
-            "Download it first, e.g. python download_qm_dataset.py --dataset qm9"
+            "Download the QM9 archive first; see pyscf_dataset/README.md"
         )
 
     summary_path = out / "summary.jsonl"

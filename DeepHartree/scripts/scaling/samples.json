@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "geometry": "all_trans_internal_coordinates",
+  "min_atoms": 40,
+  "target_max_atoms": 1000,
+  "description": "Deterministic medium-to-large molecular samples ending at the first member above 1000 atoms.",
+  "samples": [
+    {"sample_id": "alkane_n013", "system": "alkane", "monomers": 13, "natm": 41},
+    {"sample_id": "alkane_n025", "system": "alkane", "monomers": 25, "natm": 77},
+    {"sample_id": "alkane_n048", "system": "alkane", "monomers": 48, "natm": 146},
+    {"sample_id": "alkane_n091", "system": "alkane", "monomers": 91, "natm": 275},
+    {"sample_id": "alkane_n174", "system": "alkane", "monomers": 174, "natm": 524},
+    {"sample_id": "alkane_n333", "system": "alkane", "monomers": 333, "natm": 1001},
+    {"sample_id": "peg_n006", "system": "peg", "monomers": 6, "natm": 45},
+    {"sample_id": "peg_n011", "system": "peg", "monomers": 11, "natm": 80},
+    {"sample_id": "peg_n019", "system": "peg", "monomers": 19, "natm": 136},
+    {"sample_id": "peg_n032", "system": "peg", "monomers": 32, "natm": 227},
+    {"sample_id": "peg_n053", "system": "peg", "monomers": 53, "natm": 374},
+    {"sample_id": "peg_n087", "system": "peg", "monomers": 87, "natm": 612},
+    {"sample_id": "peg_n143", "system": "peg", "monomers": 143, "natm": 1004}
+  ]
+}

@@ -882,7 +882,7 @@ def main() -> None:
     if not npz_path.exists():
         raise FileNotFoundError(
             f"VQM24 npz not found: {npz_path}\n"
-            "Download it first, e.g. python download_qm_dataset.py --dataset vqm24"
+            "Download DFT_uniques.npz first; see pyscf_dataset/README.md"
         )
 
     if args.print_keys:

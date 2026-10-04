@@ -1,0 +1,4 @@
+# Optional: KS orbital surfaces and XYZ molecule rendering.
+pyvista
+ase
+rdkit

@@ -1,8 +1,0 @@
-{
-  "dataset": "vqm24",
-  "timestamp": "2026-06-30 21:31:36",
-  "backend": "direct",
-  "url": "https://zenodo.org/records/15442257/files/DFT_uniques.npz?download=1",
-  "filename": "DFT_uniques.npz",
-  "note": "VQM24 single-conformer constitutional-isomer subset."
-}

@@ -1,0 +1,9 @@
+# Optional CUDA 12 packages; install after requirements.txt.
+# Versions from the source project's GPU environment.
+# GPU workflows use PySCF 2.14.0 instead of the CPU reference version.
+pyscf==2.14.0
+cupy-cuda12x==13.3.0
+cutensor-cu12==2.0.2
+gpu4pyscf-cuda12x==1.7.6
+# Used by the numerical AD Coulomb path above 400 Gaussian shells.
+fmm3dpy==2.1.0
